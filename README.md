@@ -7,6 +7,11 @@ Network engineering student at Mansoura University, Faculty of Engineering. I bu
 ### [Secure & Highly Available Campus Network](https://github.com/Zyadel3dl/campus-network-noc)
 **Graduation project.** A four-college campus network in GNS3: eight staff and student VLANs, OSPF between two IOSv routers, and two FortiGate firewalls with zone-based policies and NAT, plus a network operations centre for monitoring. Routing, trunking and failover behaviour verified.
 
+## Tools
+
+- **[NetTelemetry](https://github.com/Zyadel3dl/nettelemetry)** — SNMP polling, rate calculation, threshold alerts and a self-contained HTML dashboard for the GNS3 lab. Python, SQLite, pytest, CI.
+- **[configaudit](https://github.com/Zyadel3dl/configaudit)** — audits Cisco IOS running-configs against ten security checks and produces a severity-ranked HTML report. Python standard library only, pytest, ruff, CI.
+
 ## Network Labs
 
 Completed labs, each with its configuration, topology and test evidence.
